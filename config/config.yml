@@ -1,0 +1,22 @@
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  dbName: electricity-price-analysis
+  username: root
+  password: "123456"
+  parameter: charset=utf8mb4&loc=UTC&parseTime=true
+  # parameter: charset=utf8&loc=UTC&parseTime=true
+  tablePrefix: t_
+
+transparency:
+  domain:   "https://web-api.tp.entsoe.eu/api"
+  token:    "683f77da-1d71-4fdd-9247-0e7862e612c6"
+
+ziqing:
+  domain:   "https://eu.myheatpump.com:8443"
+
+
+logger:
+  logLevel:  Trace
+  logPath:  logs
+  
